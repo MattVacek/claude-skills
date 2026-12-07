@@ -1,0 +1,12 @@
+{
+  "name": "mattvacek",
+  "description": "Claude skills by Matyáš Vacek",
+  "owner": { "name": "Matyáš Vacek", "url": "https://matyasvacek.cz" },
+  "plugins": [
+    {
+      "name": "mattvacek-skills",
+      "source": "./",
+      "description": "Conversation handoff, todo orchestrator (Claude Code), natural Czech writing."
+    }
+  ]
+}

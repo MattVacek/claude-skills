@@ -1,0 +1,8 @@
+{
+  "name": "mattvacek-skills",
+  "description": "Skills by Matyáš Vacek: conversation handoff, todo orchestrator, natural Czech writing.",
+  "version": "1.0.0",
+  "author": { "name": "Matyáš Vacek", "url": "https://matyasvacek.cz" },
+  "homepage": "https://github.com/MattVacek/claude-skills",
+  "license": "MIT"
+}
